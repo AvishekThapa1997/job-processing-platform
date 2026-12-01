@@ -8,15 +8,15 @@ import com.learning.job_processing_platform.service.IJobService;
 @Component
 public class StartUpRunner implements CommandLineRunner {
 
-    private final IJobService jobService;
+	private final IJobService jobService;
 
-    public StartUpRunner(IJobService jobService) {
-        this.jobService = jobService;
-    }
+	public StartUpRunner(IJobService jobService) {
+		this.jobService = jobService;
+	}
 
-    @Override
-    public void run(String... args) throws Exception {
-        this.jobService.findJob();
-    }
+	@Override
+	public void run(String... args) throws Exception {
+		this.jobService.findJob();
+	}
 
 }
