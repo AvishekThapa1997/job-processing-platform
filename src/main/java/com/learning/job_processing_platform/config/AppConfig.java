@@ -11,14 +11,15 @@ import com.learning.job_processing_platform.client.RedisTestImpl;
 @Configuration
 public class AppConfig {
 
-    @Bean
-    @Primary
-    public IRedisClient getRedisClient() {
-        return new RedisClientImpl(6379, "localhost");
-    }
+	@Bean
+	@Primary
+	public IRedisClient redisClient() {
+		return new RedisClientImpl(6379, "localhost");
+	}
 
-    @Bean
-    public IRedisClient getRedisTestClient() {
-        return new RedisTestImpl();
-    }
+	@Bean
+	public IRedisClient redisTestClient() {
+		return new RedisTestImpl();
+	}
+
 }

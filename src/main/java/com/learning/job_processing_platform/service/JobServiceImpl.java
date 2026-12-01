@@ -10,12 +10,12 @@ public class JobServiceImpl implements IJobService {
 
 	private final IJobRepository jobRepository;
 
-	private final IJobRepository testRepositoryImpl;
+	private final IJobRepository testJobRepository;
 
 	public JobServiceImpl(IJobRepository jobRepository,
-			@Qualifier("jobRepositoryTestImpl") IJobRepository testRepositoryImpl) {
+			@Qualifier("jobRepositoryTestImpl") IJobRepository testJobRepository) {
 		this.jobRepository = jobRepository;
-		this.testRepositoryImpl = testRepositoryImpl;
+		this.testJobRepository = testJobRepository;
 	}
 
 	@Override
@@ -23,7 +23,7 @@ public class JobServiceImpl implements IJobService {
 		System.out.println("==========LEARING IOC AND SPRING DEPENDENCY INJECTION===================");
 		System.out.println("\n");
 		this.jobRepository.findJob();
-		this.testRepositoryImpl.findJob();
+		this.testJobRepository.findJob();
 		System.out.println("\n");
 		System.out.println("==========LEARING IOC AND SPRING DEPENDENCY INJECTION===================");
 	}

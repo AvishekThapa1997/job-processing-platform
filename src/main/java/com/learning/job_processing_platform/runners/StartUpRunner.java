@@ -11,13 +11,15 @@ import com.learning.job_processing_platform.service.IJobService;
 public class StartUpRunner implements CommandLineRunner {
 
 	private final IJobService jobService;
+
 	private final IJobService jobService2;
+
 	private final IRedisClient redisClient;
+
 	private final IRedisClient redisClient2;
 
-	public StartUpRunner(IJobService jobService, IRedisClient redisClient,
-			IJobService jobService2,
-			@Qualifier("getRedisTestClient") IRedisClient redisClient2) {
+	public StartUpRunner(IJobService jobService, IRedisClient redisClient, IJobService jobService2,
+			@Qualifier("redisTestClient") IRedisClient redisClient2) {
 		this.jobService = jobService;
 		this.redisClient = redisClient;
 		this.jobService2 = jobService2;
