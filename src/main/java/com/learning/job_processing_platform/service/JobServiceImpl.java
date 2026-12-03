@@ -1,9 +1,8 @@
 package com.learning.job_processing_platform.service;
 
 import org.springframework.beans.factory.annotation.Qualifier;
-import org.springframework.beans.factory.config.ConfigurableBeanFactory;
-import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
+import org.springframework.web.context.annotation.ApplicationScope;
 
 import com.learning.job_processing_platform.repository.IJobRepository;
 
@@ -11,7 +10,7 @@ import jakarta.annotation.PostConstruct;
 import jakarta.annotation.PreDestroy;
 
 @Component
-@Scope(ConfigurableBeanFactory.SCOPE_PROTOTYPE)
+@ApplicationScope
 public class JobServiceImpl implements IJobService {
 
 	private final IJobRepository jobRepository;
