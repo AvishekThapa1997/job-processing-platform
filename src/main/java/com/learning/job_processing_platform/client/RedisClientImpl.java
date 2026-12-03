@@ -16,4 +16,9 @@ public class RedisClientImpl implements IRedisClient {
 		System.out.println(String.format("Connectin to redis : %d %s", port, host));
 	}
 
+	@Override
+	public void close() {
+		System.out.println("Closing Redis Connection");
+	}
+
 }

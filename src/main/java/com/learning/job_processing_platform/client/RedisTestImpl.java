@@ -7,4 +7,9 @@ public class RedisTestImpl implements IRedisClient {
 		System.out.println("Connecting Test redis");
 	}
 
+	@Override
+	public void close() {
+		System.out.println("CLOSING TEST REDIS CONNECTION");
+	}
+
 }

@@ -4,4 +4,6 @@ public interface IRedisClient {
 
 	void connect();
 
+	void close();
+
 }

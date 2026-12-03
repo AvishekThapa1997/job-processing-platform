@@ -28,12 +28,7 @@ public class StartUpRunner implements CommandLineRunner {
 
 	@Override
 	public void run(String... args) throws Exception {
-		this.jobService.findJob();
-		this.redisClient.connect();
-		this.redisClient2.connect();
-
-		System.out.println(String.format("Jobservice1 == Jobservice2 : %b", this.jobService == this.jobService2));
-		System.out.println(String.format("RedisClient == RedisClient2 : %b", this.redisClient == this.redisClient2));
+		System.out.println("RUNNER");
 	}
 
 }
