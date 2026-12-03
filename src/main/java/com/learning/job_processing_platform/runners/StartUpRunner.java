@@ -29,6 +29,8 @@ public class StartUpRunner implements CommandLineRunner {
 	@Override
 	public void run(String... args) throws Exception {
 		System.out.println("RUNNER");
+		System.out.println("LEARNING BEAN SCOPE");
+		System.out.println(String.format("Is Job service object same = %b", this.jobService == this.jobService2));
 	}
 
 }
